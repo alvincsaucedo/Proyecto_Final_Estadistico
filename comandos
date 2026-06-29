@@ -1,5 +1,5 @@
 #activar terminal
-#python analisis_delicias.py
+#python analisis_moodle.py
 
 #Activar streamlit
-#streamlit run app_delicias.py
+#streamlit run app.moodle.py
