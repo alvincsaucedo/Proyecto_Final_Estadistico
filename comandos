@@ -3,3 +3,6 @@
 
 #Activar streamlit
 #streamlit run app.moodle.py
+
+#activar dashboard
+#streamlit run dashboard_moodle_fijo.py
